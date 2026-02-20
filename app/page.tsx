@@ -1,4 +1,5 @@
 import InputForm from "@/components/InputForm";
+import AuthButton from "@/components/AuthButton";
 
 export default function HomePage() {
   return (
@@ -8,6 +9,7 @@ export default function HomePage() {
         <p className="text-gray-500 mt-1">뭐라고 답하지?</p>
       </div>
       <InputForm />
+      <AuthButton />
     </div>
   );
 }
